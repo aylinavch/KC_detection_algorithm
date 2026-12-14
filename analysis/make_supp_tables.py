@@ -69,11 +69,11 @@ def main() -> None:
                    "llccccc", "Set & Rater & TP/FN/FP/TN & Recall & Specificity & Accuracy & F1", rows, note, star=True))
     # S5: negative sampling
     ns = pd.read_csv(RESULTS / "experts_vs_svm" / "negatives_sensitivity.csv")
-    name = {"original": "Original (submitted)", "random": "Uniform random", "expert_rejected_first": "Expert-rejected first"}
+    name = {"original": "Both non-KC first (model set)", "random": "Uniform random", "expert_rejected_first": "Expert-rejected first"}
     rows = [f"{name[r.scheme]} & {r.train_neg_not_scored} & {f(r.own_f1)} & {f(r.set476_f1)} & {f(r.all_precision)} & {f(r.all_f1)} & {f(r.hard_neg_specificity)}" for _, r in ns.iterrows()]
     T.append(table("Sensitivity to the sampling of the 240 training negatives (LOSO).", "tabS_neg", "lcccccc",
                    "Scheme & Not scored & F1 own & F1 476 & Prec. all & F1 all & Spec. hard", rows,
-                   "Not scored: training negatives never labeled by an expert. Values in \\%. Expert-rejected first: Both non-KC and A-rejected Disagreement events before random fill."))
+                   "Not scored: training negatives marked by neither expert. Values in \\%. Expert-rejected first: Both non-KC and A-rejected Disagreement events before random fill."))
     # S5b: accuracy by agreement category (moved from the main text)
     lp = pd.read_csv(RESULTS / "loso" / "loso_predictions.csv"); ms = lp[lp.in_model_set]
     rows = []
