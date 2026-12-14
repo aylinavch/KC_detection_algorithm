@@ -1,0 +1,12 @@
+# Configuration of the labeling tool. Copy to labeling_config.toml (ignored by git) and edit.
+recordings_dir  = "data/dataset1/raw"          # <subject>.vhdr (BrainVision)
+hypnograms_dir  = "data/dataset1/hypnograms"   # <subject>_scoring.txt (one stage code per 30-s epoch)
+annotations_dir = "annotations"                # output: <subject>_annotations_<scorer>_<mode>.txt
+subjects        = ["ExpS11", "ExpS12"]
+eeg_channels    = ["C4_1", "C3_1"]             # displayed; the first one is used by the localizer
+# model         = "kc_model.joblib"            # needed only for --mode auto (see README)
+
+[bands]                                        # band-pass per channel type (Hz)
+eeg = [0.16, 35]
+eog = [0.16, 10]
+emg = [10, 90]

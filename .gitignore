@@ -1,0 +1,27 @@
+# Data are not distributed with this repository (see README.md)
+data/
+results/
+*.vhdr
+*.vmrk
+*.eeg
+*.edf
+*.npz
+*.joblib
+
+# Private files of the study
+rescoring_key*.csv
+*rescoring_merged*.csv
+
+# Local configuration
+labeling_config.toml
+
+# Python and editors
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+.vscode/
+.idea/

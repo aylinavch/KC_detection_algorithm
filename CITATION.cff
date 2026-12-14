@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this software or the labels, please cite the paper below."
+title: "kcdetector: waveform-based K-complex detection and expert labels"
+type: software
+license: MIT
+repository-code: "https://github.com/aylinavch/KC_detection_algorithm"
+authors:
+  - family-names: "Vazquez Chenlo"
+    given-names: "Aylin A."
+    email: "ayvazquez@itba.edu.ar"
+    affiliation: "Instituto Tecnológico de Buenos Aires (ITBA)"
+  - family-names: "Gonzalez"
+    given-names: "María Cecilia"
+  - family-names: "Gorosito"
+    given-names: "Laura"
+  - family-names: "Forcato"
+    given-names: "Cecilia"
+  - family-names: "Ramele"
+    given-names: "Rodrigo"
+preferred-citation:
+  type: article
+  title: "A Waveform-Based SVM for K-Complex Detection: Performance in the Context of Inter-Expert Agreement"
+  authors:
+    - family-names: "Vazquez Chenlo"
+      given-names: "Aylin A."
+    - family-names: "Gonzalez"
+      given-names: "María Cecilia"
+    - family-names: "Gorosito"
+      given-names: "Laura"
+    - family-names: "Forcato"
+      given-names: "Cecilia"
+    - family-names: "Ramele"
+      given-names: "Rodrigo"
+  journal: "IEEE Journal of Biomedical and Health Informatics"
+  status: submitted
+  year: 2026

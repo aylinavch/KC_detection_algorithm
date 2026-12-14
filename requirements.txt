@@ -1,0 +1,14 @@
+# Exact versions with which the analyses of the paper were run (Python 3.13).
+# Install the package itself with:  pip install -e ".[analysis,labeling,test]"
+numpy==2.5.3
+scipy==1.18.1
+pandas==3.0.5
+scikit-learn==1.9.1
+mne==1.13.2
+matplotlib==3.11.2
+statsmodels==0.15.0
+yasa==0.8.1
+tslearn==0.10.0
+joblib==1.6.0
+pillow==13.0.0
+pytest
